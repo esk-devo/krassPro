@@ -1,0 +1,75 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #ff0000;
+  --color-secondary: #000000;
+  --color-accent: #a8a8a8;
+  --color-dark-bg: #000000;
+  --color-light-bg: #e8e8e8;
+  --color-text-dark: #000000;
+  --color-text-light: #ffffff;
+  --font-sans: "Poppins", sans-serif;
+  --font-poppins: "Poppins", sans-serif;
+}
+
+@keyframes fadeInUp {
+  from { opacity: 0; transform: translateY(50px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes scrollDot {
+  0%, 100% { top: 8px; opacity: 1; }
+  50% { top: 24px; opacity: 0.5; }
+}
+
+.animate-fade-in-up { animation: fadeInUp 1s ease forwards; }
+.animate-fade-in { animation: fadeIn 1s ease forwards; }
+.animate-scroll { animation: scrollDot 2s infinite; }
+
+.project-cover { filter: grayscale(100%); transition: filter 400ms ease, transform 400ms ease; }
+@media (hover: hover) {
+  .group:hover .project-cover { filter: grayscale(0%); transform: scale(1.05); }
+}
+@media (hover: none) {
+  .project-cover { filter: grayscale(0%); }
+}
+
+.reveal { opacity: 0; transform: translateY(24px); transition: opacity 0.6s ease, transform 0.6s ease; }
+.reveal.is-visible { opacity: 1; transform: translateY(0); }
+@media (prefers-reduced-motion: reduce) {
+  .reveal { opacity: 1; transform: none; transition: none; }
+}
+
+@keyframes floatY {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-12px); }
+}
+
+.animate-float { animation: floatY 6s ease-in-out infinite; }
+
+@media (max-height: 699px) {
+  .hero-scroll-indicator { display: none; }
+}
+
+@keyframes heroZoomOut {
+  from { transform: scale(1.12); }
+  to { transform: scale(1); }
+}
+
+.animate-hero-zoom {
+  animation: heroZoomOut 2000ms cubic-bezier(0.22, 1, 0.36, 1) both;
+  will-change: transform;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-hero-zoom {
+    animation: none;
+    transform: scale(1);
+    will-change: auto;
+  }
+}
