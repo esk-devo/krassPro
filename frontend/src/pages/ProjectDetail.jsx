@@ -75,6 +75,7 @@ export default function ProjectDetail() {
               src={heroImage}
               alt={project.title}
               className={`absolute inset-0 w-full h-full object-cover object-[center_top] md:object-[center_5%] ${reduced ? '' : 'animate-hero-zoom'}`}
+               style={project.heroPosition ? { objectPosition: project.heroPosition } : undefined}
               width="2000"
               height="1080"
               loading="eager"

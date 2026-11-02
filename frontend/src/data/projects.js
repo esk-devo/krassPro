@@ -115,9 +115,11 @@ export const projects = [
     category: 'residential',
     location: 'New Cairo',
     client: 'Military Works Administration',
-    value: 60000000,
     featured: false,
     images: [vc1, vc2, vc3],
+    // tune: heroPosition is object-position; the second value moves the visible band (0% = top of the photo, 100% = bottom)
+    heroImageIndex: 0,
+    heroPosition: '50% 55%',
     // TODO: review
     description: 'Located in New Cairo, The Vill Compound is a residential development designed to offer a modern and comfortable living experience. Combining contemporary architectural design with thoughtfully planned spaces, the project focuses on quality construction, functionality, and attention to detail, creating a welcoming residential environment.',
   },
