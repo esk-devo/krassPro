@@ -13,6 +13,7 @@ const folderToSlug = {
   'Mazarine Extension project ( villas - chalets )': 'mazarine-extension',
   "PEOPLE_S PARK NEW ADMINISTRATIVE CAPITAL": 'peoples-park',
   'scala mountain view': 'scala-mountain-view',
+  'the vill compound': 'the-vill-compound',
 }
 
 const imageExt = /\.(jpe?g|png|webp|tif?f)$/i

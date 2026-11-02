@@ -19,6 +19,11 @@ if (duplicateSlugs.length > 0) {
   errors.push(`Duplicate slugs: ${[...new Set(duplicateSlugs)].join(', ')}`)
 }
 
+if (slugMatches.length !== 7) {
+  ok = false
+  errors.push(`Expected 7 projects, found ${slugMatches.length}`)
+}
+
 const expectedSlugs = [
   'diplomatic-district',
   'dora-al-karaz',
@@ -26,6 +31,7 @@ const expectedSlugs = [
   'mazarine-extension',
   'peoples-park',
   'scala-mountain-view',
+  'the-vill-compound',
 ]
 
 for (const slug of expectedSlugs) {

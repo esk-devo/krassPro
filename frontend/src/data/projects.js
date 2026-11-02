@@ -30,6 +30,11 @@ import sm1 from '../assets/projects/scala-mountain-view/1.webp'
 import sm2 from '../assets/projects/scala-mountain-view/2.webp'
 import sm3 from '../assets/projects/scala-mountain-view/3.webp'
 
+// the-vill-compound images
+import vc1 from '../assets/projects/the-vill-compound/1.webp'
+import vc2 from '../assets/projects/the-vill-compound/2.webp'
+import vc3 from '../assets/projects/the-vill-compound/3.webp'
+
 export const projects = [
   {
     slug: 'diplomatic-district',
@@ -38,11 +43,10 @@ export const projects = [
     category: 'residential',
     location: 'New Administrative Capital',
     client: 'Military Works Administration',
-    value: 80000000,
     featured: true,
     images: [dd1, dd2, dd3],
     // TODO: review
-    description: 'Diplomatic District Project is located in the New Administrative Capital. It was contracted to the Military Works Administration.',
+    description: 'Diplomatic District Project is Located in New Alamein City, Mazarine Extension is a premium residential development featuring a collection of villas and chalets. The project combines contemporary architectural design with carefully planned spaces, offering a modern coastal lifestyle that balances comfort, elegance, and functionality.',
   },
   {
     slug: 'dora-al-karaz',
@@ -51,11 +55,10 @@ export const projects = [
     category: 'residential',
     location: 'New Administrative Capital', // TODO: PDF table says New Cairo, confirm
     client: 'Military Works Administration',
-    value: 75000000,
     featured: false,
     images: [dk1, dk2, dk3],
     // TODO: review
-    description: 'Dora Al Karaz Project is located in the New Administrative Capital. It was contracted to the Military Works Administration.',
+    description: 'Dora Al Karaz Project is Located in Egypt’s New Administrative Capital, Dora Al Karaz Project showcases a modern approach to urban development, combining contemporary architectural design with functional spaces and attention to detail. The project reflects a commitment to quality construction and creating spaces that meet modern living standards.',
   },
   {
     slug: 'peoples-park',
@@ -64,11 +67,10 @@ export const projects = [
     category: 'administrative',
     location: 'New Administrative Capital, Western Sector',
     client: 'Military Works Administration',
-    value: 75000000,
     featured: false,
     images: [pp1, pp2, pp3],
     // TODO: review
-    description: "People's Park is a project in the New Administrative Capital, Western Sector. It was contracted to the Military Works Administration.",
+    description: "A landmark development in the New Administrative Capital, People's Park is designed to create an inviting outdoor environment that combines open green spaces, thoughtful landscaping, and functional recreational areas. Located in the Western Sector, the project reflects a commitment to quality execution and well-planned public spaces.",
   },
   {
     slug: 'galala-heights',
@@ -77,11 +79,10 @@ export const projects = [
     category: 'mixed-use',
     location: 'Ain Sokhna',
     client: 'Military Works Administration',
-    value: 92000000,
     featured: true,
     images: [gh1, gh2, gh3],
     // TODO: review
-    description: 'Galala Heights Ain Sokhna is located in Ain Sokhna. It was contracted to the Military Works Administration.',
+    description: 'Galala Heights Ain Sokhna is Located in Ain Sokhna, Galala Heights is a development that reflects the harmony between modern architecture and the natural beauty of its surroundings. The project focuses on delivering well-planned spaces with attention to construction quality, precision, and architectural details, creating a distinctive development in one of Egypt’s remarkable coastal destinations.',
   },
   {
     slug: 'mazarine-extension',
@@ -90,11 +91,10 @@ export const projects = [
     category: 'residential',
     location: 'New Alameen',
     client: 'Military Works Administration',
-    value: 112000000,
     featured: true,
     images: [me1, me2, me3],
     // TODO: review
-    description: 'Mazarine Extension (Villas - Chalets) is located in New Alameen. It was contracted to the Military Works Administration.',
+    description: 'Mazarine Extension (Villas - Chalets) is Located in New Alamein City, Mazarine Extension is a premium residential development featuring a collection of villas and chalets. The project combines contemporary architectural design with carefully planned spaces, offering a modern coastal lifestyle that balances comfort, elegance, and functionality.',
   },
   {
     slug: 'scala-mountain-view',
@@ -103,11 +103,23 @@ export const projects = [
     category: 'residential',
     location: 'Mountain View',
     client: null,
-    value: 70000000,
     featured: false,
     images: [sm1, sm2, sm3],
     // TODO: review
-    description: 'Scala Mountain View is located in Mountain View.',
+    description: 'Scala Mountain View is Located in Mountain View, Scala is a distinctive residential development that brings together contemporary architecture, elegant design, and thoughtfully planned spaces. The project reflects a balance between modern living and natural surroundings, with a focus on quality construction, functionality, and attention to detail.',
+  },
+  {
+    slug: 'the-vill-compound',
+    title: 'The Vill Compound',
+    shortName: 'The Vill Compound',
+    category: 'residential',
+    location: 'New Cairo',
+    client: 'Military Works Administration',
+    value: 60000000,
+    featured: false,
+    images: [vc1, vc2, vc3],
+    // TODO: review
+    description: 'Located in New Cairo, The Vill Compound is a residential development designed to offer a modern and comfortable living experience. Combining contemporary architectural design with thoughtfully planned spaces, the project focuses on quality construction, functionality, and attention to detail, creating a welcoming residential environment.',
   },
 ]
 
