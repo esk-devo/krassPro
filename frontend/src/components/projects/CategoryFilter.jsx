@@ -1,7 +1,7 @@
 import { useSearchParams } from 'react-router-dom'
 import { getUsedCategories } from '../../data/projects.js'
 
-export default function CategoryFilter() {
+export default function CategoryFilter({ onFilter }) {
   const [searchParams, setSearchParams] = useSearchParams()
   const categories = getUsedCategories()
   const requested = searchParams.get('category')
@@ -24,7 +24,10 @@ export default function CategoryFilter() {
       <button
         type="button"
         aria-pressed={active === null}
-        onClick={() => setCategory(null)}
+        onClick={() => {
+          setCategory(null)
+          onFilter?.()
+        }}
         className={`${btnBase} ${active === null ? 'bg-primary text-white' : 'bg-white text-text-dark border border-gray-200 hover:border-primary hover:text-primary'}`}
       >
         All
@@ -34,7 +37,10 @@ export default function CategoryFilter() {
           key={c.id}
           type="button"
           aria-pressed={active === c.id}
-          onClick={() => setCategory(c.id)}
+          onClick={() => {
+            setCategory(c.id)
+            onFilter?.()
+          }}
           className={`${btnBase} ${active === c.id ? 'bg-primary text-white' : 'bg-white text-text-dark border border-gray-200 hover:border-primary hover:text-primary'}`}
         >
           {c.label}

@@ -20,7 +20,7 @@ export default function ScrollManager() {
     } else {
       window.scrollTo({ top: 0, behavior: 'auto' })
     }
-  }, [location])
+  }, [location.pathname, location.hash])
 
   return null
 }
