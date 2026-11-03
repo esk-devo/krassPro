@@ -39,9 +39,9 @@ export default function Footer() {
             <div>
               <h4 className="text-lg font-semibold mb-4 text-text-light">Contact</h4>
               <ul className="list-none space-y-2 text-white/70">
-                {company.address && <li>{company.address}</li>}
                 {company.phone && <li>{company.phone}</li>}
                 {company.email && <li>{company.email}</li>}
+                {company.address && <li>{company.address}</li>}
               </ul>
             </div>
           )}
