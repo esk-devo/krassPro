@@ -34,6 +34,8 @@ import sm3 from '../assets/projects/scala-mountain-view/3.webp'
 import vc1 from '../assets/projects/the-vill-compound/1.webp'
 import vc2 from '../assets/projects/the-vill-compound/2.webp'
 import vc3 from '../assets/projects/the-vill-compound/3.webp'
+import vc4 from '../assets/projects/the-vill-compound/4.webp'
+import vc5 from '../assets/projects/the-vill-compound/5.webp'
 
 export const projects = [
   {
@@ -98,15 +100,15 @@ export const projects = [
   },
   {
     slug: 'scala-mountain-view',
-    title: 'Scala Mountain View',
-    shortName: 'Scala Mountain View',
+    title: 'SKala Mountain View',
+    shortName: 'SKala Mountain View',
     category: 'residential',
     location: 'Mountain View',
     client: null,
     featured: false,
     images: [sm1, sm2, sm3],
     // TODO: review
-    description: 'Scala Mountain View is Located in Mountain View, Scala is a distinctive residential development that brings together contemporary architecture, elegant design, and thoughtfully planned spaces. The project reflects a balance between modern living and natural surroundings, with a focus on quality construction, functionality, and attention to detail.',
+    description: 'SKala Mountain View is Located in Mountain View, SKala is a distinctive residential development that brings together contemporary architecture, elegant design, and thoughtfully planned spaces. The project reflects a balance between modern living and natural surroundings, with a focus on quality construction, functionality, and attention to detail.',
   },
   {
     slug: 'the-vill-compound',
@@ -116,7 +118,7 @@ export const projects = [
     location: 'New Cairo',
     client: 'Military Works Administration',
     featured: false,
-    images: [vc1, vc2, vc3],
+    images: [vc1, vc2, vc3, vc4, vc5],
     // tune: heroPosition is object-position; the second value moves the visible band (0% = top of the photo, 100% = bottom)
     heroImageIndex: 0,
     heroPosition: '50% 55%',
