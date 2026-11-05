@@ -46,7 +46,7 @@ export const projects = [
     category: 'residential',
     location: 'New Cairo',
     client: 'Military Works Administration',
-    featured: false,
+    featured: true,
     images: [vc1, vc2, vc3, vc4, vc5],
     // tune: heroPosition is object-position; the second value moves the visible band (0% = top of the photo, 100% = bottom)
     heroImageIndex: 0,
@@ -75,7 +75,7 @@ export const projects = [
     category: 'administrative',
     location: 'New Administrative Capital, Western Sector',
     client: 'Military Works Administration',
-    featured: false,
+    featured: true,
     images: [pp1, pp2, pp3],
     // TODO: review
     description: "A landmark development in the New Administrative Capital, People's Park is designed to create an inviting outdoor environment that combines open green spaces, thoughtful landscaping, and functional recreational areas. Located in the Western Sector, the project reflects a commitment to quality execution and well-planned public spaces.",
@@ -101,7 +101,7 @@ export const projects = [
     category: 'residential',
     location: 'New Alameen',
     client: 'Military Works Administration',
-    featured: true,
+    featured: false,
     images: [me1, me2, me3],
     // TODO: review
     description: 'Mazarine Extension (Villas - Chalets) is Located in New Alamein City, Mazarine Extension is a premium residential development featuring a collection of villas and chalets. The project combines contemporary architectural design with carefully planned spaces, offering a modern coastal lifestyle that balances comfort, elegance, and functionality.',
@@ -126,7 +126,7 @@ export const projects = [
     category: 'residential',
     location: 'New Administrative Capital',
     client: 'Military Works Administration',
-    featured: true,
+    featured: false,
     images: [dd1, dd2, dd3],
     // TODO: review
     description: 'Diplomatic District Project is Located in New Alamein City, Mazarine Extension is a premium residential development featuring a collection of villas and chalets. The project combines contemporary architectural design with carefully planned spaces, offering a modern coastal lifestyle that balances comfort, elegance, and functionality.',
